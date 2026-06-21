@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="mainPage.css">
+    <title>Father's Day Gift</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Margarine&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="mainArea">
+        <img src="bg2.png">
+
+        <!--teddy bear-->
+        <div class="areaTeddy hotspot margarine-regular" onclick="showNote('teddy')"></div>
+        <div class="note margarine-regular locTeddy" id="note-teddy">
+            Thanks for being there when it's hard.
+            <span onclick="hideNote('teddy')">x</span>
+        </div>
+
+        <!--plant-->
+        <div class="areaPlant hotspot margarine-regular" onclick="showNote('plant')"></div>
+        <div class="locPlant note margarine-regular" id="note-plant">
+            Thanks for helping me grow into who I am today.
+            <span onclick="hideNote('plant')">x</span>
+        </div>
+
+        <!--computer-->
+        <div class="areaComputer hotspot margarine-regular" onclick="showNote('computer')"></div>
+        <div class="note margarine-regular locComputer" id="note-computer">
+            Thanks for showing me the tech world.
+            <span onclick="hideNote('computer')">x</span>
+        </div>
+
+        <!--canvas-->
+        <div class="areaCanvas hotspot margarine-regular" onclick="showNote('canvas')"></div>
+        <div class="note margarine-regular locCanvas" id="note-canvas">
+            Thanks for painting.
+            <span onclick="hideNote('canvas')">x</span>
+        </div>
+
+        <!--clock-->
+        <div class="areaClock hotspot margarine-regular" onclick="showNote('clock')"></div>
+        <div class="note margarine-regular locClock" id="note-clock">
+            Thanks for all the time you've given me.
+            <span onclick="hideNote('clock')">x</span>
+        </div>
+
+        <!--tea-->
+        <div class="areaTea hotspot margarine-regular" onclick="showNote('tea')"></div>
+        <div class="note margarine-regular locTea" id="note-tea">
+            Thanks for always keeping me warm.
+            <span onclick="hideNote('tea')">x</span>
+        </div>
+
+        <!--blanket-->
+        <div class="areaBlanket hotspot margarine-regular" onclick="showNote('blanket')"></div>
+        <div class="note margarine-regular locBlanket" id="note-blanket">
+            Thanks for always keeping me cozy.
+            <span onclick="hideNote('blanket')">x</span>
+        </div>
+
+        <!--window-->
+        <div class="areaWindow hotspot margarine-regular" onclick="showNote('window')"></div>
+        <div class="note margarine-regular locWindow" id="note-window">
+            Thanks for showing me the world.
+            <span onclick="hideNote('window')">x</span>
+        </div>
+
+        <!--pens-->
+        <div class="areaPens hotspot margarine-regular" onclick="showNote('pens')"></div>
+        <div class="note margarine-regular locPens" id="note-pens">
+            Thanks for encouraging my creativity.
+            <span onclick="hideNote('pens')">x</span>
+        </div>
+
+        <!--memories-->
+        <div class="areaMemory hotspot margarine-regular" onclick="showNote('memory')"></div>
+        <div class="note margarine-regular locMemory" id="note-memory">
+            Thanks for all the memories we've made.
+            <span onclick="hideNote('memory')">x</span>
+        </div>
+    </div>
+
+    <script src="mainPage.js"></script>
+</body>
+</html>
